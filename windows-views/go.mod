@@ -1,4 +1,4 @@
-module dmix-surface-bridge/windows-views
+module dmix-mcu-eucon-bridge/windows-views
 
 go 1.20
 

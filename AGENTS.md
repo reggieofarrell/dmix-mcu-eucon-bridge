@@ -1,4 +1,4 @@
-# Working on dMix Surface Bridge
+# Working on the dMix MCU–EUCON Bridge
 
 Read [the handoff](docs/HANDOFF.md) before choosing a hardware or architecture task. This standalone checkout is the working source for future changes. Some field guides describe an earlier checkout, an installed kit on a removable drive, or tools already registered on one workstation.
 

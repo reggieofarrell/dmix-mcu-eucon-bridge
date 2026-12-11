@@ -1,4 +1,4 @@
-# dMix Surface Bridge
+# dMix MCU–EUCON Bridge
 
 Control a Violet Audio dMix 128 from an Avid Ethernet surface through EuControl’s Mackie Control ports. The Mac Studio and Windows 11 Dell have been tested with an S3. An eight-fader Artist Mix is the next compact front-of-house candidate.
 
