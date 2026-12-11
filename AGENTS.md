@@ -2,6 +2,16 @@
 
 Read [the handoff](docs/HANDOFF.md) before choosing a hardware or architecture task. This standalone checkout is the working source for future changes. Some field guides describe an earlier checkout, an installed kit on a removable drive, or tools already registered on one workstation.
 
+## Repo-local skills
+
+Choose the guide that matches the failing part of the signal path. Each guide is also readable directly from a fresh clone.
+
+| When the task is about | Skill |
+|---|---|
+| Claiming an S3 or Artist Mix, a silent EuControl port, or verifying a Main fader in both directions | [dmix-surface-check](.agents/skills/dmix-surface-check/SKILL.md) |
+| Studio and Fader Control selecting different destinations, or a send motor updating only on recall | [dmix-send-follow](.agents/skills/dmix-send-follow/SKILL.md) |
+| A regression in the custom bridge, its Studio reader, or its simulated hardware tests | [dmix-bridge-debug](.agents/skills/dmix-bridge-debug/SKILL.md) |
+
 ## Starting without hardware
 
 From the repository root, with Node 24 and Python 3 installed:
