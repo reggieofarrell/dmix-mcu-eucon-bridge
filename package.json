@@ -8,5 +8,6 @@
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0"
-  }
+  },
+  "version": "0.1.0"
 }

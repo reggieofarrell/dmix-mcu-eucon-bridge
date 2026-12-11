@@ -4,7 +4,7 @@ The native Mac proof of concept succeeded. A physical S3 fader changed the inten
 
 ## Current checkpoint · December 11
 
-Development is paused at the hardware bench. Resume when the operator is ready for the Artist Mix Main-fader test below. The standalone repository is named `dmix-mcu-eucon-bridge`. At this checkpoint the Mac checkout has no Git remote. The operator plans to review it before publishing to GitHub. Once an approved remote is available, use the [machine-switch workflow](../AGENTS.md#switching-machines) to transfer each checkpoint. The four original setup messages were rewritten locally to follow Conventional Commits before publication. Use the current history for handoff SHAs. On a fresh clone run `npm ci --include=dev` to activate the commit-msg hook.
+Development is paused at the hardware bench. Resume when the operator is ready for the Artist Mix Main-fader test below. The standalone repository is named `dmix-mcu-eucon-bridge`. The initial repository version is 0.1.0, recorded in `package.json`. At this checkpoint the Mac checkout has no Git remote. The operator plans to review it before publishing to GitHub. Once an approved remote is available, use the [machine-switch workflow](../AGENTS.md#switching-machines) to transfer each checkpoint. The four original setup messages were rewritten locally to follow Conventional Commits before publication. Use the current history for handoff SHAs. On a fresh clone run `npm ci --include=dev` to activate the commit-msg hook.
 
 ## Where the operator paused
 
