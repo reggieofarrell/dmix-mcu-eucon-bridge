@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Chrome MIDI routing check</title>
+<style>body{font:18px system-ui;max-width:54em;margin:2em}button{font:inherit;padding:.4em}pre{white-space:pre-wrap}</style>
+<h1>Chrome MIDI routing check</h1>
+<button id="start">Test EuMidi1 and EuMidi2</button>
+<p id="status"></p><pre id="ports"></pre>
+<p id="fader">Move fader 1 up a short distance, then release it.</p>
+<button id="bottom" disabled>Return fader 1 to the bottom</button><p id="motor"></p>
+<pre id="events">No surface messages yet.</pre>
+<script>
+const el=id=>document.getElementById(id);
+const number=port=>Number(/^Euphonix EuMidi(\d+)$/i.exec(port.name.trim())?.[1]);
+const showPorts=s=>el('ports').textContent+=s+'\n';
+el('start').onclick=async()=>{
+ const button=el('start');button.disabled=true;
+ try {
+  const access=await navigator.requestMIDIAccess({sysex:true});
+  el('status').textContent='SysEx permission: '+access.sysexEnabled;
+  const counts=new Map(), recent=[];
+  let primaryOutput, position=0, touched=false;
+  const updateMotor=()=>{el('bottom').disabled=!primaryOutput || touched || position<500;};
+  el('bottom').onclick=()=>{
+   if(!primaryOutput || touched || position<500)return;
+   try{
+    primaryOutput.send([0xe0,0,0]);
+    el('motor').textContent='Sent bottom position to EuMidi1.';
+   }catch(e){el('motor').textContent=e.name+' — '+e.message;}
+  };
+  for (const input of access.inputs.values()) {
+   const n=number(input);if(!(n>=1 && n<=8))continue;
+   try {
+    await input.open();
+    input.onmidimessage=({data})=>{
+     if(data.length===1 && (data[0]===0xfe || data[0]===0xf8)) return;
+     if(n===1 && data.length===3){
+      if(data[0]===0xe0){
+       position=data[1]+128*data[2];
+       el('fader').textContent='Fader 1 position: '+position+' / 16383';
+      }
+      if((data[0]===0x90 || data[0]===0x80) && data[1]===0x68)
+       touched=data[0]===0x90 && data[2]>0;
+      updateMotor();
+     }
+     counts.set(n,(counts.get(n)||0)+1);
+     const bytes=Array.from(data,b=>b.toString(16).padStart(2,'0')).join(' ');
+     recent.unshift('EuMidi'+n+'   '+bytes);recent.splice(8);
+     el('events').textContent='Received: '+Array.from(counts,([k,v])=>'EuMidi'+k+' ('+v+')').join(', ')+'\n'+recent.join('\n');
+    };
+    showPorts('Listening: '+input.name);
+   }catch(e){showPorts(input.name+' input: '+e.message);}
+  }
+  for(const [n,device,label] of [[1,0x14,'WEB 1'],[2,0x15,'WEB 9']]){
+   const output=Array.from(access.outputs.values()).find(p=>number(p)===n);
+   if(!output){showPorts('EuMidi'+n+' output missing');continue;}
+   try{
+    await output.open();
+    if(n===1){primaryOutput=output;updateMotor();}
+    output.send([0xf0,0,0,0x66,device,0x12,0,...Array.from(label.padEnd(7),c=>c.charCodeAt(0)),0xf7]);
+    showPorts('Label sent to '+output.name+': '+label);
+   }catch(e){showPorts(output.name+' output: '+e.message);}
+  }
+ }catch(e){el('status').textContent=e.name+' — '+e.message;button.disabled=false;}
+};
+</script></html>

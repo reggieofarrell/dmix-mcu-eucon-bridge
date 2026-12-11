@@ -1,0 +1,10 @@
+2026-12-09T14:57:37.807Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | 90 6F 7F | note 111 on (127)
+2026-12-09T14:57:37.939Z sent 8 position 0
+2026-12-09T14:57:37.940Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | 90 6F 00 | note 111 off (0)
+2026-12-09T14:57:42.731Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | 90 6F 7F | note 111 on (127)
+2026-12-09T14:57:43.008Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | 90 6F 7F | note 111 on (127)
+2026-12-09T14:57:43.101Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | 90 6F 00 | note 111 off (0)
+2026-12-09T14:57:43.101Z sent 8 position 0
+2026-12-09T14:57:43.493Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | 90 68 7F | note 104 on (127)
+2026-12-09T14:57:43.632Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | 90 68 00 | note 104 off (0)
+2026-12-09T14:57:43.632Z sent 9 position 0

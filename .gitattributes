@@ -1,0 +1,4 @@
+*.cmd text eol=crlf
+*.sh text eol=lf
+# LCD captures include the transmitted fixed-width padding.
+docs/evidence/native-mcu/pan-xt.log -text whitespace=-blank-at-eol

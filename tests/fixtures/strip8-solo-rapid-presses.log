@@ -1,0 +1,5 @@
+2026-12-09T17:01:22.057Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | 90 0F 7F | note 15 on (127)
+2026-12-09T17:01:22.059Z sent 8 solo 0
+2026-12-09T17:01:22.069Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | 90 0F 00 | note 15 off (0)
+2026-12-09T17:01:22.087Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | 90 0F 7F | note 15 on (127)
+2026-12-09T17:01:22.088Z sent 8 solo 1

@@ -1,0 +1,91 @@
+2026-12-09T23:38:17.961Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | 90 18 7F | note 24 on (127)
+2026-12-09T23:38:18.101Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | 90 18 00 | note 24 off (0)
+2026-12-09T23:38:19.286Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | 90 69 7F | note 105 on (127)
+2026-12-09T23:38:19.390Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 70 00 | pitch bend strip 2 = 112
+2026-12-09T23:38:19.401Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 20 01 | pitch bend strip 2 = 160
+2026-12-09T23:38:19.413Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 20 02 | pitch bend strip 2 = 288
+2026-12-09T23:38:19.422Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 50 02 | pitch bend strip 2 = 336
+2026-12-09T23:38:19.431Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 20 03 | pitch bend strip 2 = 416
+2026-12-09T23:38:19.440Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 00 04 | pitch bend strip 2 = 512
+2026-12-09T23:38:19.451Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 70 05 | pitch bend strip 2 = 752
+2026-12-09T23:38:19.460Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 20 07 | pitch bend strip 2 = 928
+2026-12-09T23:38:19.471Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 50 08 | pitch bend strip 2 = 1104
+2026-12-09T23:38:19.483Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 00 0B | pitch bend strip 2 = 1408
+2026-12-09T23:38:19.489Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 10 0C | pitch bend strip 2 = 1552
+2026-12-09T23:38:19.501Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 60 0D | pitch bend strip 2 = 1760
+2026-12-09T23:38:19.510Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 30 0F | pitch bend strip 2 = 1968
+2026-12-09T23:38:19.521Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 10 11 | pitch bend strip 2 = 2192
+2026-12-09T23:38:19.530Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 60 12 | pitch bend strip 2 = 2400
+2026-12-09T23:38:19.541Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 10 14 | pitch bend strip 2 = 2576
+2026-12-09T23:38:19.550Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 60 14 | pitch bend strip 2 = 2656
+2026-12-09T23:38:19.559Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 20 15 | pitch bend strip 2 = 2720
+2026-12-09T23:38:19.571Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 50 15 | pitch bend strip 2 = 2768
+2026-12-09T23:38:19.580Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 60 15 | pitch bend strip 2 = 2784
+2026-12-09T23:38:19.593Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 30 16 | pitch bend strip 2 = 2864
+2026-12-09T23:38:19.602Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 50 16 | pitch bend strip 2 = 2896
+2026-12-09T23:38:19.609Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 60 16 | pitch bend strip 2 = 2912
+2026-12-09T23:38:19.621Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 00 17 | pitch bend strip 2 = 2944
+2026-12-09T23:38:19.629Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 20 17 | pitch bend strip 2 = 2976
+2026-12-09T23:38:19.643Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 50 17 | pitch bend strip 2 = 3024
+2026-12-09T23:38:19.652Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 20 18 | pitch bend strip 2 = 3104
+2026-12-09T23:38:19.661Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 60 18 | pitch bend strip 2 = 3168
+2026-12-09T23:38:19.670Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 30 19 | pitch bend strip 2 = 3248
+2026-12-09T23:38:19.681Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 50 19 | pitch bend strip 2 = 3280
+2026-12-09T23:38:19.692Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 70 19 | pitch bend strip 2 = 3312
+2026-12-09T23:38:19.711Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 20 1A | pitch bend strip 2 = 3360
+2026-12-09T23:38:19.731Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 40 1A | pitch bend strip 2 = 3392
+2026-12-09T23:38:19.742Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 60 1A | pitch bend strip 2 = 3424
+2026-12-09T23:38:19.751Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 00 1B | pitch bend strip 2 = 3456
+2026-12-09T23:38:19.760Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 30 1B | pitch bend strip 2 = 3504
+2026-12-09T23:38:19.772Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 50 1B | pitch bend strip 2 = 3536
+2026-12-09T23:38:19.780Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 00 1C | pitch bend strip 2 = 3584
+2026-12-09T23:38:19.830Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 20 1C | pitch bend strip 2 = 3616
+2026-12-09T23:38:19.855Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 70 1C | pitch bend strip 2 = 3696
+2026-12-09T23:38:19.860Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 10 1D | pitch bend strip 2 = 3728
+2026-12-09T23:38:19.871Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 30 1D | pitch bend strip 2 = 3760
+2026-12-09T23:38:19.880Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 70 1D | pitch bend strip 2 = 3824
+2026-12-09T23:38:19.893Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 40 1E | pitch bend strip 2 = 3904
+2026-12-09T23:38:19.907Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 70 1E | pitch bend strip 2 = 3952
+2026-12-09T23:38:20.011Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | E1 10 1F | pitch bend strip 2 = 3984
+2026-12-09T23:38:20.069Z RX MCU Euphonix MIDI Euphonix Port 1 ticks=0 | 90 69 00 | note 105 off (0)
+2026-12-09T23:38:20.069Z sent 2 position 0
+2026-12-09T23:38:23.042Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | 90 68 7F | note 104 on (127)
+2026-12-09T23:38:23.202Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 00 00 | pitch bend strip 1 = 0
+2026-12-09T23:38:23.220Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 00 01 | pitch bend strip 1 = 128
+2026-12-09T23:38:23.231Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 00 02 | pitch bend strip 1 = 256
+2026-12-09T23:38:23.240Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 00 03 | pitch bend strip 1 = 384
+2026-12-09T23:38:23.252Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 10 04 | pitch bend strip 1 = 528
+2026-12-09T23:38:23.263Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 10 06 | pitch bend strip 1 = 784
+2026-12-09T23:38:23.272Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 30 07 | pitch bend strip 1 = 944
+2026-12-09T23:38:23.281Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 10 08 | pitch bend strip 1 = 1040
+2026-12-09T23:38:23.290Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 70 08 | pitch bend strip 1 = 1136
+2026-12-09T23:38:23.301Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 50 09 | pitch bend strip 1 = 1232
+2026-12-09T23:38:23.310Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 40 0A | pitch bend strip 1 = 1344
+2026-12-09T23:38:23.326Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 30 0C | pitch bend strip 1 = 1584
+2026-12-09T23:38:23.333Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 00 0E | pitch bend strip 1 = 1792
+2026-12-09T23:38:23.342Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 50 0F | pitch bend strip 1 = 2000
+2026-12-09T23:38:23.351Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 20 12 | pitch bend strip 1 = 2336
+2026-12-09T23:38:23.362Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 30 14 | pitch bend strip 1 = 2608
+2026-12-09T23:38:23.371Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 00 15 | pitch bend strip 1 = 2688
+2026-12-09T23:38:23.382Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 50 15 | pitch bend strip 1 = 2768
+2026-12-09T23:38:23.391Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 30 16 | pitch bend strip 1 = 2864
+2026-12-09T23:38:23.405Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 30 17 | pitch bend strip 1 = 2992
+2026-12-09T23:38:23.416Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 40 18 | pitch bend strip 1 = 3136
+2026-12-09T23:38:23.420Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 70 18 | pitch bend strip 1 = 3184
+2026-12-09T23:38:23.432Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 00 1A | pitch bend strip 1 = 3328
+2026-12-09T23:38:23.441Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 40 1A | pitch bend strip 1 = 3392
+2026-12-09T23:38:23.452Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 30 1B | pitch bend strip 1 = 3504
+2026-12-09T23:38:23.463Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 30 1C | pitch bend strip 1 = 3632
+2026-12-09T23:38:23.473Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 70 1C | pitch bend strip 1 = 3696
+2026-12-09T23:38:23.482Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 40 1D | pitch bend strip 1 = 3776
+2026-12-09T23:38:23.491Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 60 1D | pitch bend strip 1 = 3808
+2026-12-09T23:38:23.500Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 00 1E | pitch bend strip 1 = 3840
+2026-12-09T23:38:23.581Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 20 1E | pitch bend strip 1 = 3872
+2026-12-09T23:38:23.592Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 50 1E | pitch bend strip 1 = 3920
+2026-12-09T23:38:23.601Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 70 1E | pitch bend strip 1 = 3952
+2026-12-09T23:38:23.610Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 20 1F | pitch bend strip 1 = 4000
+2026-12-09T23:38:23.622Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 40 1F | pitch bend strip 1 = 4032
+2026-12-09T23:38:23.630Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 20 20 | pitch bend strip 1 = 4128
+2026-12-09T23:38:23.651Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | E0 50 20 | pitch bend strip 1 = 4176
+2026-12-09T23:38:23.700Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | 90 68 00 | note 104 off (0)
+2026-12-09T23:38:23.700Z sent 9 position 0

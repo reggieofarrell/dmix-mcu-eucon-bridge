@@ -1,0 +1,34 @@
+Mixer A inputs 1–16. Desk names and levels matched before and after initialization.
+{"i.0.mix": "-0.3749756103", "i.1.mix": "-200", "i.10.mix": "-200", "i.11.mix": "-200", "i.12.mix": "-200", "i.13.mix": "-200", "i.14.mix": "-200", "i.15.mix": "-200", "i.2.mix": "-200", "i.3.mix": "-200", "i.4.mix": "-200", "i.5.mix": "-200", "i.6.mix": "-200", "i.7.mix": "-200", "i.8.mix": "-200", "i.9.mix": "-200"}
+2026-12-09T04:50:01.468Z sent 1 label A In1
+2026-12-09T04:50:01.468Z sent 1 position 14116
+2026-12-09T04:50:01.468Z sent 2 label A In2
+2026-12-09T04:50:01.468Z sent 2 position 0
+2026-12-09T04:50:01.468Z sent 3 label A In3
+2026-12-09T04:50:01.468Z sent 3 position 0
+2026-12-09T04:50:01.468Z sent 4 label A In4
+2026-12-09T04:50:01.468Z sent 4 position 0
+2026-12-09T04:50:01.468Z sent 5 label A In5
+2026-12-09T04:50:01.468Z sent 5 position 0
+2026-12-09T04:50:01.468Z sent 6 label A In6
+2026-12-09T04:50:01.469Z sent 6 position 0
+2026-12-09T04:50:01.469Z sent 7 label A In7
+2026-12-09T04:50:01.469Z sent 7 position 0
+2026-12-09T04:50:01.469Z sent 8 label A In8
+2026-12-09T04:50:01.469Z sent 8 position 0
+2026-12-09T04:50:01.469Z sent 9 label A In9
+2026-12-09T04:50:01.469Z sent 9 position 0
+2026-12-09T04:50:01.469Z sent 10 label A In10
+2026-12-09T04:50:01.469Z sent 10 position 0
+2026-12-09T04:50:01.469Z sent 11 label A In11
+2026-12-09T04:50:01.469Z sent 11 position 0
+2026-12-09T04:50:01.469Z sent 12 label A In12
+2026-12-09T04:50:01.469Z sent 12 position 0
+2026-12-09T04:50:01.469Z sent 13 label A In13
+2026-12-09T04:50:01.469Z sent 13 position 0
+2026-12-09T04:50:01.469Z sent 14 label A In14
+2026-12-09T04:50:01.469Z sent 14 position 0
+2026-12-09T04:50:01.469Z sent 15 label A In15
+2026-12-09T04:50:01.469Z sent 15 position 0
+2026-12-09T04:50:01.469Z sent 16 label A In16
+2026-12-09T04:50:01.469Z sent 16 position 0

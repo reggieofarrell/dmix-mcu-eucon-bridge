@@ -1,0 +1,9 @@
+.build/
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+connection.json
+connection.json.views.json

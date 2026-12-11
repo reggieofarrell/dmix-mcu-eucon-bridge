@@ -1,0 +1,10 @@
+2026-12-09T20:30:46.783Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | 90 19 7F | note 25 on (127)
+2026-12-09T20:30:46.873Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | 90 19 00 | note 25 off (0)
+2026-12-09T20:30:48.321Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | 90 21 7F | note 33 on (127)
+2026-12-09T20:30:48.326Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | B0 11 41 | CC 17 = 65
+2026-12-09T20:30:48.447Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | B0 11 01 | CC 17 = 1
+2026-12-09T20:30:48.459Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | B0 11 41 | CC 17 = 65
+2026-12-09T20:30:48.495Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | B0 11 01 | CC 17 = 1
+2026-12-09T20:30:50.050Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | 90 21 7F | note 33 on (127)
+2026-12-09T20:30:51.650Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | 90 19 7F | note 25 on (127)
+2026-12-09T20:30:51.831Z RX XT Euphonix MIDI Euphonix Port 2 ticks=0 | 90 19 00 | note 25 off (0)

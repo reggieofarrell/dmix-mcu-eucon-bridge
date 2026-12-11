@@ -1,0 +1,28 @@
+login 200 has cookie true
+Listening for browser selection
+2026-12-11T01:58:13.665Z message {"id":1,"strip":"i.32"}
+2026-12-11T01:58:14.348Z message {"id":1,"strip":"i.30"}
+2026-12-11T01:58:20.369Z message {"id":1,"strip":"i.30"}
+2026-12-11T01:58:20.446Z message {"id":1,"strip":"i.31"}
+2026-12-11T01:58:20.447Z message {"id":1,"strip":"i.31"}
+2026-12-11T01:58:21.167Z message {"id":1,"strip":"i.30"}
+2026-12-11T01:58:21.170Z message {"id":1,"strip":"i.30"}
+2026-12-11T01:58:58.261Z message {"id":1,"strip":"i.31"}
+2026-12-11T01:58:58.263Z message {"id":1,"strip":"i.31"}
+2026-12-11T01:59:00.149Z message {"id":1,"strip":"i.30"}
+2026-12-11T01:59:00.150Z message {"id":1,"strip":"i.30"}
+2026-12-11T01:59:02.688Z message {"id":1,"strip":"i.31"}
+2026-12-11T01:59:02.691Z message {"id":1,"strip":"i.31"}
+2026-12-11T01:59:03.327Z message {"id":1,"strip":"i.30"}
+2026-12-11T01:59:03.328Z message {"id":1,"strip":"i.30"}
+2026-12-11T01:59:04.045Z message {"id":1,"strip":"i.31"}
+2026-12-11T01:59:04.046Z message {"id":1,"strip":"i.31"}
+2026-12-11T01:59:04.589Z message {"id":1,"strip":"i.30"}
+2026-12-11T01:59:04.590Z message {"id":1,"strip":"i.30"}
+2026-12-11T01:59:04.977Z message {"id":1,"strip":"i.31"}
+2026-12-11T01:59:04.978Z message {"id":1,"strip":"i.31"}
+2026-12-11T01:59:07.118Z message {"id":1,"strip":"i.30"}
+2026-12-11T01:59:07.121Z message {"id":1,"strip":"i.30"}
+2026-12-11T01:59:50.507Z message {"id":1,"strip":"i.31"}
+2026-12-11T01:59:50.510Z message {"id":1,"strip":"i.31"}
+2026-12-11T02:01:45.944Z message {"id":1,"strip":"a.2"}
