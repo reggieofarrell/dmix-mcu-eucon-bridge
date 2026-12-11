@@ -12,7 +12,7 @@ Agents must keep project memory in Git as work happens. Record a meaningful resu
 
 ## Switching machines
 
-**“I’m moving to another machine,” “switching to the Dell/Mac,” or an equivalent development handoff request triggers the following workflow.** It authorizes committing the in-scope work and pushing the handoff branch to the project remote already approved by the operator. Initial GitHub publication still requires the operator’s review.
+**“I’m moving to another machine,” “switching to the Dell/Mac,” or an equivalent development handoff request triggers the following workflow.** It authorizes committing the in-scope work and pushing the handoff branch to the project remote already approved by the operator. The approved public remote is [reggieofarrell/dmix-mcu-eucon-bridge](https://github.com/reggieofarrell/dmix-mcu-eucon-bridge).
 
 1. **Finish the outgoing checkpoint.** Inspect the current branch, upstream, staged and unstaged changes, and relevant untracked files. Update the handoff with what works, what is partial, which checks ran, and the first action on the destination. Include any local-only prerequisites or surface ownership steps. Preserve unrelated work separately and identify anything relevant that cannot travel in Git.
 2. **Commit the work and its memory.** Review the staged diff, run checks appropriate to the changes, and record failures or unrun hardware checks. Working code and unfinished experiments can both be handed off when clearly labeled. If the existing commit already contains the complete checkpoint, use it.
@@ -21,7 +21,7 @@ Agents must keep project memory in Git as work happens. Record a meaningful resu
 
 ## Conventional Commits
 
-On each new developer checkout, use Node 24 with npm and run `npm ci --include=dev` from the repository root. The prepare step sets this clone’s `core.hooksPath` to `.githooks`. The commit-msg hook checks each proposed message using the pinned local commitlint installation. Run `npm run lint:commits` to check the full history reachable from HEAD. GitHub Actions runs that history check on pushes and pull requests once the repository is published.
+On each new developer checkout, use Node 24 with npm and run `npm ci --include=dev` from the repository root. The prepare step sets this clone’s `core.hooksPath` to `.githooks`. The commit-msg hook checks each proposed message using the pinned local commitlint installation. Run `npm run lint:commits` to check the full history reachable from HEAD. GitHub Actions runs that history check on pushes and pull requests.
 
 All new agent-authored commits must use Conventional Commits. Use a lowercase type, an optional scope in parentheses, an optional `!` for a breaking change, then a colon, a space and a specific summary. Use `feat` for new behavior, `fix` for a correction, and an appropriate type such as `docs`, `test`, `refactor`, `build`, `ci`, `perf` or `chore` for other work. For an incompatible change, explain the impact and migration in a `BREAKING CHANGE:` footer separated from the body or header by a blank line. These messages are the input for future changelog generation. [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) · [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version)
 
