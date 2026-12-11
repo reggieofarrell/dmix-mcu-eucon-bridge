@@ -27,17 +27,7 @@ All new agent-authored commits must use Conventional Commits. Use a lowercase ty
 
 Examples include `fix(midi): refresh the send motor after a Studio edit` and `docs(handoff): record Artist Mix port findings for the Dell`. Use a feature or fix subject only when the commit actually delivers that behavior. A machine switch is a checkpoint. Version bumps and release tags belong to a separately requested release.
 
-## Repo-local skills
-
-Choose the guide that matches the failing part of the signal path. Each guide is also readable directly from a fresh clone.
-
-| When the task is about | Skill |
-|---|---|
-| Claiming an S3 or Artist Mix, a silent EuControl port, or verifying a Main fader in both directions | [dmix-surface-check](.agents/skills/dmix-surface-check/SKILL.md) |
-| Studio and Fader Control selecting different destinations, or a send motor updating only on recall | [dmix-send-follow](.agents/skills/dmix-send-follow/SKILL.md) |
-| A regression in the custom bridge, its Studio reader, or its simulated hardware tests | [dmix-bridge-debug](.agents/skills/dmix-bridge-debug/SKILL.md) |
-
-### Updating skills as we learn
+## Updating skills as we learn
 
 Any repo-local skill can evolve as hardware tests, software updates, or operator feedback change what we know. When a finding changes a procedure, tell the operator which skill you would update, what you would change, and why. Get the operator’s permission before editing the skill or its bundled helpers. An explicit request to make that change already grants permission for it.
 
