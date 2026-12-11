@@ -1,0 +1,8 @@
+#!/bin/sh
+set -eu
+
+if [ ! -x node_modules/.bin/commitlint ]; then
+  echo "Install the repository's commit checker with npm ci --include=dev." >&2
+  exit 1
+fi
+exec node_modules/.bin/commitlint --edit "$1"

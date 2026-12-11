@@ -21,6 +21,8 @@ Agents must keep project memory in Git as work happens. Record a meaningful resu
 
 ## Conventional Commits
 
+On each new developer checkout, use Node 24 with npm and run `npm ci --include=dev` from the repository root. The prepare step sets this clone’s `core.hooksPath` to `.githooks`. The commit-msg hook checks each proposed message using the pinned local commitlint installation. Run `npm run lint:commits` to check the full history reachable from HEAD. GitHub Actions runs that history check on pushes and pull requests once the repository is published.
+
 All new agent-authored commits must use Conventional Commits. Use a lowercase type, an optional scope in parentheses, an optional `!` for a breaking change, then a colon, a space and a specific summary. Use `feat` for new behavior, `fix` for a correction, and an appropriate type such as `docs`, `test`, `refactor`, `build`, `ci`, `perf` or `chore` for other work. For an incompatible change, explain the impact and migration in a `BREAKING CHANGE:` footer separated from the body or header by a blank line. These messages are the input for future changelog generation. [Conventional Commits 1.0.0](https://www.conventionalcommits.org/en/v1.0.0/) · [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version)
 
 Examples include `fix(midi): refresh the send motor after a Studio edit` and `docs(handoff): record Artist Mix port findings for the Dell`. Use a feature or fix subject only when the commit actually delivers that behavior. A machine switch is a checkpoint. Version bumps and release tags belong to a separately requested release.

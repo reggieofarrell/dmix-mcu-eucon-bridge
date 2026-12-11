@@ -1,0 +1,12 @@
+{
+  "name": "dmix-mcu-eucon-bridge",
+  "private": true,
+  "scripts": {
+    "prepare": "git config --local core.hooksPath .githooks",
+    "lint:commits": "commitlint --to HEAD"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0"
+  }
+}
