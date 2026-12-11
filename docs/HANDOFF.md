@@ -2,6 +2,10 @@
 
 The native Mac proof of concept succeeded. A physical S3 fader changed the intended dMix Main input, and lowering that input in Live dMix Studio moved the same S3 motor back. This worked on a strip from each eight-channel port. The outstanding show-critical issue is that Studio and the surface can be on different send destinations. **Use Studio for Matrix input levels on Fader Control 2.0.1. A surface gesture on that page can change a Main input.**
 
+## Current checkpoint · December 11
+
+Development is paused at the hardware bench. Resume when the operator is ready for the Artist Mix Main-fader test below. The standalone repository is named `dmix-mcu-eucon-bridge`. At this checkpoint the Mac checkout has no Git remote. The operator plans to review it before publishing to GitHub. Once an approved remote is available, use the [machine-switch workflow](../AGENTS.md#switching-machines) to transfer each checkpoint. The four setup commits precede the Conventional Commits rule.
+
 ## Where the operator paused
 
 The S3 was claimed by the Mac Studio. Fader Control 2.0.1 was connected to the dMix 128 on firmware 2.0.4. In EuControl, `fader-control` had Mackie group 1–4. Fader Control used Euphonix ports 1 and 2 for the primary and XT banks, with 16 strips and XT display ID 0x15 on port 2. Studio was in **Live dMix**, Mixer A, Sync Domain **A**. Fader Control **Follow Me** was on. Both applications were last verified on **Main, CH 17–32**. These are last observations, not a saved show or a live status check.
